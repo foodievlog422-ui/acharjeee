@@ -1,0 +1,1 @@
+{"description":"Abhijit Acharjee Tuition Centre — standalone website (zero dependencies)","engines":{"node":">=18"},"name":"acharjeee-tuition-centre","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
