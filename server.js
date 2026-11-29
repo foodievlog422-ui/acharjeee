@@ -235,7 +235,6 @@ function layout(title, body, session) {
   <a href="/attendance-info">Attendance</a>
   <a href="/notes-info">Important Notes</a>
   ${logged ? '<a href="/account">My Account</a><a href="/logout">Logout</a>' : '<a href="/login">Login</a>'}
-  <a href="/admin">Admin</a>
   <div class="drawer-foot"><p>${esc(s.address)}</p><a class="btn" href="tel:${esc(s.phone)}">Call ${esc(s.phone)}</a></div>
 </nav>
 <div id="scrim" class="scrim"></div>
